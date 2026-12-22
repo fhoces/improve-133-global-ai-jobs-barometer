@@ -58,7 +58,8 @@ exposure step and the counts ("second check" below), and the evidence on what is
 - **Second check, cause of the earlier difference (0.10).** It came from our code. Some occupations join several O*NET
   codes, and the code took the mean of their scores. One weighted mean over all the codes is closer to the published scores,
   and is now the default. For the 678 occupations with one code the difference is 0.003 at most. For the 96 with several it
-  is 0.04 at most, and that rest is not explained. With O*NET of December 2025 the change moves no occupation into or out
+  is 0.04 at most. The cause of that rest was found later the same day, in the check of another study: in the published
+  scores some of these codes count more than once in the average. With O*NET of December 2025 the change moves no occupation into or out
   of the top quartile.
 - **Exposure step against PwC: close, not equal.** PwC prints 6.85 for lawyers, and 0.974 on the 0 to 1 scale
   (methodology, page 6). The code gives 6.67 and 0.957 with O*NET of December 2025. The matrix is not PwC's, so no match
