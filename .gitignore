@@ -1,0 +1,11 @@
+__pycache__/
+*.pdf
+*.zip
+# inputs: public files, fetched by the reader (see README.md)
+improved/inputs/aioe/
+improved/inputs/onet*/
+# derived from the AIOE file, which states no licence: made by 01_exposure.py
+improved/out/scores_*.csv
+# made-up test files (the test writes them to a temporary folder and deletes them)
+MADE_UP*
+*.made_up.csv

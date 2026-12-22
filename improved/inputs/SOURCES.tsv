@@ -1,0 +1,4 @@
+file	address	date	sha256	bytes	licence
+inputs/aioe/AIOE_DataAppendix.xlsx	https://raw.githubusercontent.com/AIOE-Data/AIOE/main/AIOE_DataAppendix.xlsx	2026-12-22	c123b4c64840aff3568ae6c97256678719b88a74d45b6362dbefb5af34667b95	170359	none stated; the README asks for a citation
+inputs/onet24_2/Abilities.txt	https://www.onetcenter.org/dl_files/database/db_24_2_text.zip (Abilities.txt)	2026-12-22	d587cbc253ca27963f3d8be18a5143a4adb99b56b00ab3fadc2466e7183dff7d	8662758	CC BY 4.0
+inputs/onet30_1/Abilities.txt	https://www.onetcenter.org/dl_files/database/db_30_1_text.zip (Abilities.txt)	2026-12-22	822f866b0f441376edc8a282bf0f77c8c3f687c456dcd607b12de86fccba8e71	8557526	CC BY 4.0

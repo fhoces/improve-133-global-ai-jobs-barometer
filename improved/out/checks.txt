@@ -1,0 +1,33 @@
+Checks by arithmetic on printed numbers. The main output (report, page 13) was not run: the postings are not public.
+
+1. The quartiles do not hold equal numbers of postings
+US postings by quartile, 2024: 11, 22, 32, 35 percent. A cut over these postings would give 25 each.
+US postings by quartile, 2025: 11, 22, 33, 33 percent. A cut over these postings would give 25 each.
+This fits quartiles cut over occupations, each counted once.
+
+2. Ratios on page 20 of the deck
+207 / 144 = 1.44, printed 1.4: agrees
+52 / 7 = 7.4, printed 7: agrees
+
+3. Mentions of a new skill cannot grow by 35 percent
+More than 10 mentions in 2025 and 5 or fewer in 2019: at least 11 / 5 - 1 = +120 percent per skill.
+So the 35 percent is not a growth of skill mentions. It counts postings.
+
+4. Share of seniorised roles in 2019
+Growth of US entry-level postings in the top quartile is not printed. Two drawn lines stand near it, 2019 to 2025:
+  entry-level postings, four countries, the US about 73 percent of their postings (report, page 12): +4 percent
+  all US postings, entry-level or not (US edition, page 8): -5 percent
+With +35 and -10 percent for the two groups, seniorised roles were 32 or 11 percent of these postings in 2019.
+
+5. An occupation or a single posting
+A traditionally senior skill has 5 or fewer mentions in all entry-level postings of the quartile in 2019. So the postings of
+2019 that hold one are at most 5 times the number of such skills. Lightcast's skill list has about 34,000 skills
+(lightcast.io/taxonomies/skills-taxonomy, read 2026-12-22), and 52 percent of the new skills of the top quartile are
+traditionally senior (deck, page 20). So at most about 17,700 skills can count.
+Different skills needed if single postings were classified, and the 2.4 million US entry-level jobs of the press release are
+those of 2019 and 2025 together:
+  in the top quartile alone: 75,000 or 27,000 (first or second growth of part 4): too many and too many
+  in all four quartiles, a quarter of them in the top one: 19,000 or 7,000 (first or second growth of part 4): too many and possible
+Even where it is possible, each skill would need its 5 mentions in 5 postings that hold no other such skill.
+A classification of occupations has no such limit: all entry-level postings of a seniorised occupation count, in both years.
+This is evidence for the occupation, not proof: one of the four cases allows single postings.

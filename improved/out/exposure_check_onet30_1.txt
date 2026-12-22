@@ -1,0 +1,7 @@
+774 occupations scored
+Lawyers: raw 6.67, scaled 0.957 (PwC prints 6.85 and 0.974 with its own matrix)
+682 of the 774 published occupations found
+correlation with the published scores 0.99500
+largest difference 0.666 standard deviations, median 0.0370
+largest difference, 629 occupations with one O*NET code 0.614, 53 with several 0.666
+same side of the top-quartile cut: 654 of 682

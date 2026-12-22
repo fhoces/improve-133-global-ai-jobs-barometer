@@ -1,0 +1,25 @@
+Execution test on made-up files. Only passed or failed is recorded.
+02_counts.py finishes: passed
+small chunks give the same counts: passed
+mentions equal a count by hand, a skill once per posting: passed
+03_seniorised.py finishes: passed
+postings of both groups and years equal a second calculation posting by posting: passed
+planted growth of the seniorised group recovered: passed
+planted growth of the other group recovered: passed
+new skills per occupation equal the second calculation: passed
+share of new skills that are senior equals the second calculation: passed
+the planted occupations, and no other, are seniorised: passed
+switch --min-skills 1 (the note's rule) equals the second calculation: passed
+switch --unit posting equals the second calculation: passed
+switch --unit posting --min-skills 2 equals the second calculation: passed
+switch --missing senior equals the second calculation: passed
+switch --cut posted ignores occupations with no posting: passed
+03 stops when the occupation codes of the two files differ: passed
+postings with no id are counted one by one, whatever the chunk: passed
+switch --unit posting works with no posting id: passed
+02 says how many postings it leaves out: passed
+03 says how many postings have no exposure score: passed
+03 stops when the counts do not hold a year asked for: passed
+01_exposure.py equals a calculation by hand, O*NET codes pooled: passed
+switch --average scores equals a calculation by hand: passed
+scores run from 0 to 1: passed

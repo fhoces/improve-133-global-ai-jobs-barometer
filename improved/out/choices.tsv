@@ -1,0 +1,22 @@
+choice	options	chosen	why	place in the documents
+What is classified as seniorised	the occupation; the single posting	the occupation (switch --unit)	The text speaks of roles that require more than 10 such skills. The figure's note and the deck speak of postings. In 2019 a traditionally senior skill has 5 or fewer mentions in the quartile, so few postings of 2019 could be seniorised one by one. The printed numbers favor the occupation and do not prove it (out/checks.txt, part 5). The choice moves the main number	report p. 13; deck p. 22
+Threshold for a seniorised occupation	more than 10 new, traditionally senior skills; at least one such skill (it has 10 mentions by definition)	more than 10 skills (switch --min-skills)	The text and the note differ. Under the note's rule one skill is enough, since a new skill already has more than 10 mentions. The choice moves the main number	report p. 13, text and note
+Threshold for a seniorised posting (only with --unit posting)	one skill; more	one (switch --min-skills)	The deck says a posting that contains newly emerging skills. A posting cannot mention one skill ten times when skills are tags	deck p. 22
+Count for 2019	all entry-level postings of the occupations seniorised in 2025; the same flag applied to the postings of 2019	follows the unit: the first for occupations, the second for postings	Not stated	report p. 13
+Exposure scores	PwC's refreshed index; the index computed with the original public matrix	the original public matrix	PwC's matrix is not published. Any file with occ and score can take its place. The choice moves the main number	methodology pp. 5 and 6
+O*NET release	any	30.1, December 2025	PwC says it updates the abilities and names no release. 30.1 is the last of 2025	methodology p. 5
+Weight of an ability	importance times level; other	importance times level	The appendix says weighted by importance and level. The product gives the published scores of Felten, Raj and Seamans at a correlation of 0.99999	methodology p. 6
+O*NET codes that share a six-digit SOC code	one weighted mean over the abilities of all the codes; mean of their scores; scores of the mean abilities	one weighted mean over all the codes (switch --average)	Not stated. PwC says it uses the aggregation of Felten, Raj and Seamans. This rule is the closest of the three to their published scores: largest difference 0.04 standard deviations, against 0.10 and 0.22	methodology pp. 5 and 6
+What the quartiles are cut over	occupations; postings or jobs	occupations, each counted once	The deck assigns a posting by its occupation's score. The US postings by quartile are far from equal (out/checks.txt, part 1)	deck p. 21; US edition p. 9
+Occupations that set the cuts	all with a score; those with postings	all with a score (switch --cut)	Not stated	deck p. 20, note 1
+Occupation codes	six-digit SOC; four-digit ISCO	six-digit SOC	The report says SOC exists for US postings. The US edition uses four-digit ISCO for another figure. Other codes work if the scores file uses the same	report p. 8; US edition p. 11
+Entry level	0 to 2 years, 2 included	0 to 2 years, 2 included (switch --max-entry)	Stated	report p. 12
+Postings with no years of experience	left out; counted as experienced	left out (switch --missing)	Not stated. Counting them as experienced makes more skills traditionally senior	report p. 12
+A range of years	lower figure; upper figure	lower figure	Not stated	report p. 12
+Mentions of a skill	once per posting; as often as it appears	once per posting	Skills are tags. Not stated	deck p. 20, note 4
+Quartile for the traditionally senior rule	own quartile of the occupation	own quartile	Stated	report p. 13, note
+Occupations with no entry-level posting in 2019	kept; dropped	kept: all their frequent skills are new	Not stated	report p. 13
+Average of new skills per occupation	occupations with entry-level postings in either year; all with a score	those with entry-level postings in either year	Not stated. Does not touch the main number	deck p. 20
+Year of a posting	the year it was first posted; every year it was open	one year per posting, as given in the postings file	Not stated. The documents speak of postings in 2019 and in 2025	report p. 13
+Postings of occupations with no exposure score	left out; other	left out, and their number printed	The deck keeps occupations with a valid score	deck p. 20, note 1
+Duplicate postings	removed before; kept	removed before	Not stated. The code expects one row per posting	methodology p. 15
